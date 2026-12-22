@@ -62,3 +62,4 @@ Adopt one habit from day one: set the key and scale before you touch a single vo
 Eventide and Octavox are trademarks of Eventide Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and available controls may differ between plugin versions.
 
 <!-- m:a274a0e372 -->
+
